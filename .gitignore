@@ -1,0 +1,30 @@
+# Abaikan seluruh dokumen laporan, modul, panduan, dan koleksi paper
+*.docx
+*.doc
+*.pdf
+*.md
+!README.md
+!logs/experiment_log.md
+
+Dokumen_Docx/
+Paper/
+convert_pdf.py
+
+# Build artifacts & biner
+*.exe
+*.o
+*.obj
+*.out
+build/*.exe
+build/*.o
+
+# Python cache & environment
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
