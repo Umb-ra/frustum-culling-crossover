@@ -1,0 +1,9 @@
+{
+  "slope_us_per_obj": 0.015762363280401495,
+  "slope_ns_per_obj": 15.762363280401495,
+  "intercept_us": -8.766621635552951,
+  "r_squared": 0.9989199731292833,
+  "p_value": 0.0,
+  "min_overhead_pct": 0.41325621475219837,
+  "max_overhead_pct": 17.109992772903603
+}

@@ -1,0 +1,6 @@
+{
+  "n_star_tested": 50,
+  "status": "N* <= 50 (already faster at smallest tested N)",
+  "interpolated_zero_crossing_N": null,
+  "sensitivity_median_n_star": 50
+}
